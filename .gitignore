@@ -1,0 +1,11 @@
+/Library/
+/Temp/
+/Logs/
+/obj/
+/UserSettings/
+/Builds/
+*.csproj
+*.sln
+/Tests/Offline/.mcp-sdk/
+/Build/
+/Tools/RetiredWorkBuddy/codebuddy-code_Windows_x86_64.zip
